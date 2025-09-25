@@ -1,42 +1,33 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bucin LDR Kita</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Website Bucin Kita</title>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>💖 Hai <span id="namaPacar">Sayang</span> 💖</h1>
-    <p class="kata-romantis">
-      Jarak mungkin memisahkan kita, tapi hati kita tetap dekat.
-      Setiap detik aku rindu, dan setiap hembusan napas ini hanya untukmu.
-    </p>
 
-    <div class="foto-container">
-      <div class="foto">
-        <img src="img/foto_kamu.jpg" alt="Foto Kamu">
-        <p>Kamu</p>
-      </div>
-      <div class="foto">
-        <img src="img/foto_dia.jpg" alt="Foto Dia">
-        <p id="namaPacarFoto">Pacarku</p>
-      </div>
+<div class="container">
+    <h1>Hai <span id="pacarName">Sayang</span> ❤️</h1>
+
+    <div class="photos">
+        <img src="pria.png" alt="Foto Pria Kartun">
+        <img src="wanita.png" alt="Foto Wanita Kartun">
     </div>
 
-    <p class="puisi">
-      “Walau langit memisah, cinta kita takkan pernah pudar.
-      Setiap bintang malam adalah pesan rinduku untukmu.”
-    </p>
+    <div class="romantis">
+        <p id="kataRomantis"></p>
+        <p id="puisi"></p>
+    </div>
 
-    <form id="formNama">
-      <label>Masukkan Namamu:</label>
-      <input type="text" id="inputNama" placeholder="Nama kamu sayang">
-      <button type="submit">💌 Kirim</button>
-    </form>
-  </div>
+    <div class="inputNama">
+        <p>Masukkan namamu di sini agar lebih spesial:</p>
+        <input type="text" id="nameInput" placeholder="Namamu sayang…"/>
+        <button onclick="updateName()">💖 Tampilkan 💖</button>
+    </div>
+</div>
 
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
